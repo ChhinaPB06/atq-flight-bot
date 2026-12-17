@@ -1,10 +1,6 @@
 name: Personal YYC–ATQ 54-pair Flight Watch
 on:
-  push:
-    branches: [main]
-    paths: [.github/workflows/flight-watch.yml]
-  schedule:
-    - cron: '23 */4 * * *'
+  # Automatic scans retired at the repository owner's request on 2026-12-17.
   workflow_dispatch:
     inputs:
       task:
